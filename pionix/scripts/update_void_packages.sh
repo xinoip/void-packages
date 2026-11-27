@@ -43,6 +43,7 @@ main() {
 	make -C pionix stow-packages
 	bump_brave_origin
 	build_only_needed
+	xi -Su
 }
 
 main "$@"
